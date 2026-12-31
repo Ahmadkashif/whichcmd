@@ -1,0 +1,50 @@
+{
+ "commands": 67,
+ "requests": 458,
+ "shown": {
+  "word search": {
+   "top1": 0.269,
+   "top3": 0.4227,
+   "top5": 0.4886,
+   "top10": 0.5781
+  },
+  "word search, only commands with a GNU or Linux manual page": {
+   "top1": 0.3201,
+   "top3": 0.4763,
+   "top5": 0.5278,
+   "top10": 0.6496
+  },
+  "whichcmd": {
+   "top1": 0.3588,
+   "top3": 0.5602,
+   "top5": 0.6091,
+   "top10": 0.6885
+  }
+ },
+ "lead": {
+  "word search": {
+   "top1": [
+    0.0898,
+    0.0328,
+    0.1515
+   ],
+   "top5": [
+    0.1206,
+    0.0619,
+    0.1866
+   ]
+  },
+  "word search, only commands with a GNU or Linux manual page": {
+   "top1": [
+    0.0387,
+    -0.0249,
+    0.106
+   ],
+   "top5": [
+    0.0814,
+    0.033,
+    0.1356
+   ]
+  }
+ }
+}

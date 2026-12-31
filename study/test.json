@@ -1,0 +1,335 @@
+{
+ "commands": 55,
+ "requests": 354,
+ "shown": {
+  "word search": {
+   "top1": 0.3154,
+   "top3": 0.4631,
+   "top5": 0.5599,
+   "top10": 0.6573
+  },
+  "word search, only commands with a GNU or Linux manual page": {
+   "top1": 0.3263,
+   "top3": 0.5165,
+   "top5": 0.5856,
+   "top10": 0.6737
+  },
+  "whichcmd": {
+   "top1": 0.4392,
+   "top3": 0.6235,
+   "top5": 0.6758,
+   "top10": 0.7388
+  }
+ },
+ "lead": {
+  "word search": {
+   "top1": [
+    0.1238,
+    0.0634,
+    0.1921
+   ],
+   "top5": [
+    0.1159,
+    0.0392,
+    0.1917
+   ]
+  },
+  "word search, only commands with a GNU or Linux manual page": {
+   "top1": [
+    0.1129,
+    0.0474,
+    0.1888
+   ],
+   "top5": [
+    0.0902,
+    0.0126,
+    0.1727
+   ]
+  }
+ },
+ "frozen": {
+  "words.py": "d5030fc1f9539958fd28614495cbd035c6886f3761486a7ae9fd17e81fa376ba",
+  "guides.py": "e7e4ced03bc7f4802484e7c5000daa25472fcf31100b814b75cc141a3efd3b50",
+  "search.py": "e4419a416ba157c1159d03f9c54270ea9fa4ea6d092802a21bcfaa9fbafc820e",
+  "pairs.py": "aace51f41e96c4a7a9954fd243965d824e0365506cbea20ac6bf48bbd58c1cd3",
+  "weights.json": "7c0ba338be89077baf785730b468d74c8b440d7f0812264b86f781b63c41884d",
+  "guides.json.gz": "5e8a36f45ebdc14921625225bf2af65ec83548ac473b3abe050053e7e2af07c2"
+ },
+ "by_command": {
+  "bg": {
+   "requests": 3,
+   "first": 3,
+   "in_top_five": 3
+  },
+  "brew": {
+   "requests": 9,
+   "first": 6,
+   "in_top_five": 7
+  },
+  "bzip2": {
+   "requests": 10,
+   "first": 0,
+   "in_top_five": 1
+  },
+  "cal": {
+   "requests": 6,
+   "first": 1,
+   "in_top_five": 6
+  },
+  "chgrp": {
+   "requests": 10,
+   "first": 9,
+   "in_top_five": 10
+  },
+  "cp": {
+   "requests": 10,
+   "first": 9,
+   "in_top_five": 10
+  },
+  "date": {
+   "requests": 10,
+   "first": 3,
+   "in_top_five": 6
+  },
+  "diff": {
+   "requests": 10,
+   "first": 2,
+   "in_top_five": 8
+  },
+  "dirname": {
+   "requests": 1,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "exec": {
+   "requests": 1,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "false": {
+   "requests": 1,
+   "first": 0,
+   "in_top_five": 1
+  },
+  "file": {
+   "requests": 9,
+   "first": 0,
+   "in_top_five": 3
+  },
+  "find": {
+   "requests": 10,
+   "first": 5,
+   "in_top_five": 7
+  },
+  "fold": {
+   "requests": 5,
+   "first": 4,
+   "in_top_five": 5
+  },
+  "grep": {
+   "requests": 10,
+   "first": 6,
+   "in_top_five": 10
+  },
+  "head": {
+   "requests": 7,
+   "first": 3,
+   "in_top_five": 6
+  },
+  "hostname": {
+   "requests": 5,
+   "first": 2,
+   "in_top_five": 5
+  },
+  "join": {
+   "requests": 10,
+   "first": 1,
+   "in_top_five": 9
+  },
+  "kill": {
+   "requests": 8,
+   "first": 3,
+   "in_top_five": 7
+  },
+  "logout": {
+   "requests": 1,
+   "first": 1,
+   "in_top_five": 1
+  },
+  "ls": {
+   "requests": 10,
+   "first": 5,
+   "in_top_five": 7
+  },
+  "matlab": {
+   "requests": 1,
+   "first": 1,
+   "in_top_five": 1
+  },
+  "mkdir": {
+   "requests": 10,
+   "first": 5,
+   "in_top_five": 10
+  },
+  "mktemp": {
+   "requests": 6,
+   "first": 6,
+   "in_top_five": 6
+  },
+  "more": {
+   "requests": 2,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "mount": {
+   "requests": 10,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "paste": {
+   "requests": 9,
+   "first": 1,
+   "in_top_five": 3
+  },
+  "ping": {
+   "requests": 10,
+   "first": 10,
+   "in_top_five": 10
+  },
+  "popd": {
+   "requests": 1,
+   "first": 1,
+   "in_top_five": 1
+  },
+  "pushd": {
+   "requests": 5,
+   "first": 1,
+   "in_top_five": 5
+  },
+  "rename": {
+   "requests": 10,
+   "first": 1,
+   "in_top_five": 6
+  },
+  "rev": {
+   "requests": 2,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "rm": {
+   "requests": 10,
+   "first": 8,
+   "in_top_five": 10
+  },
+  "scp": {
+   "requests": 10,
+   "first": 5,
+   "in_top_five": 7
+  },
+  "sed": {
+   "requests": 10,
+   "first": 3,
+   "in_top_five": 5
+  },
+  "seq": {
+   "requests": 8,
+   "first": 4,
+   "in_top_five": 6
+  },
+  "shift": {
+   "requests": 2,
+   "first": 2,
+   "in_top_five": 2
+  },
+  "shred": {
+   "requests": 7,
+   "first": 6,
+   "in_top_five": 6
+  },
+  "sort": {
+   "requests": 10,
+   "first": 9,
+   "in_top_five": 10
+  },
+  "source": {
+   "requests": 3,
+   "first": 0,
+   "in_top_five": 1
+  },
+  "split": {
+   "requests": 10,
+   "first": 10,
+   "in_top_five": 10
+  },
+  "ssh": {
+   "requests": 10,
+   "first": 0,
+   "in_top_five": 1
+  },
+  "sshpass": {
+   "requests": 2,
+   "first": 0,
+   "in_top_five": 2
+  },
+  "strace": {
+   "requests": 1,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "su": {
+   "requests": 10,
+   "first": 0,
+   "in_top_five": 2
+  },
+  "top": {
+   "requests": 10,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "touch": {
+   "requests": 10,
+   "first": 7,
+   "in_top_five": 9
+  },
+  "tree": {
+   "requests": 10,
+   "first": 6,
+   "in_top_five": 10
+  },
+  "true": {
+   "requests": 1,
+   "first": 0,
+   "in_top_five": 0
+  },
+  "unalias": {
+   "requests": 2,
+   "first": 1,
+   "in_top_five": 2
+  },
+  "uniq": {
+   "requests": 2,
+   "first": 2,
+   "in_top_five": 2
+  },
+  "w": {
+   "requests": 2,
+   "first": 1,
+   "in_top_five": 1
+  },
+  "wc": {
+   "requests": 6,
+   "first": 6,
+   "in_top_five": 6
+  },
+  "who": {
+   "requests": 4,
+   "first": 1,
+   "in_top_five": 3
+  },
+  "yes": {
+   "requests": 2,
+   "first": 0,
+   "in_top_five": 0
+  }
+ }
+}
